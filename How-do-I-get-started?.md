@@ -1,0 +1,50 @@
+## How do I get started?
+
+FFL Project was originally a bunch of code written specific to my fantasy football league.  I did not originally build it with the intention of making it available to others, but have tried to adapt it to be installable.  That said, it's far from perfect.
+
+I'm assuming a LAMP environment.
+
+### Front end installation
+
+1. Create a new database and import fflproject.sql
+	mysqladmin -u mydbuser -p create mynewdatabase
+	mysql -u mydbuser -p mynewdatabase < fflproject.sql
+
+2. Configure your database settings in codeigniter:
+	./application/config/database.php
+	$db['default']['hostname'] = '';
+	$db['default']['username'] = '';
+	$db['default']['password'] = '';
+	$db['default']['database'] = '';
+
+3. Change password salt for flexi auth, mailserver setup, recaptcha, etc
+Flexi_auth is the Codeigniter authentication library used by FFLProject, look through this configuration file for things you'd like to change: ./application/config/flexi_auth.php
+
+4. Make sure ./.htaccess is correctly rewrites to hide /index.php/ in Codeigniter's URL.  The included .htaccess file should work as long as you are hosting FFLProject from the root of your website.
+
+5. The location ./images/team_logos should be writable by your webserver to store uploaded team logos.
+
+6. - Email templates here: ./application/views/includes/email
+   - Email settings: ./application/config/flexi_auth.php (email_reply, site_title)
+   - Email server settings: ./application/config/email.php
+
+7. You can now browse to the FFLProject root and be guided through creating the super admin account.
+
+
+### Prepare the first league.
+
+1. Create a League, the super admin account must do this.
+
+2. An account needs to join the league by using the invite URL of the newly created league.  This can be the super admin user, but I'd recommend not using super admin to participate in leagues.
+
+3. Assign league admin.  This can be done by the super admin, once the newly created league has at least 1 owner.  This new league admin can be used to set up the league specific settings.
+
+4. As league admin, set max teams and max roster, then define positions and scoring.
+    PLAYERS WONT SHOW UP IN SEARCH RESULTS UNTIL YOUR LEAGUE HAS POSITIONS DEFINED
+
+#
+# Back end installation (python):
+#
+argparse
+nflgame
+DB config
