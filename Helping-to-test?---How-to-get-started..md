@@ -45,8 +45,13 @@ Flexi_auth is the Codeigniter authentication library used by FFLProject, look th
     PLAYERS WONT SHOW UP IN SEARCH RESULTS UNTIL YOUR LEAGUE HAS POSITIONS DEFINED
 
 #
-# Back end installation (python):
+### Back end installation (python):
 #
-argparse
-nflgame
-DB config
+install argparse
+install nflgame
+edit ./python/config.py with your DB credentials
+
+To test, you should be able to update players using:
+python update.py -players
+- or -
+python update.py -players -photos (if you want to assign generic photos to players)
