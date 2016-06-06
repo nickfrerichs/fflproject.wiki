@@ -55,3 +55,5 @@ To test, you should be able to update players using:
 python update.py -players
 - or -
 python update.py -players -photos (if you want to assign generic photos to players)
+
+As for the rest of the backend, it's very much in development, stay tuned.
