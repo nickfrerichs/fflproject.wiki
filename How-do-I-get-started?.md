@@ -17,18 +17,20 @@ I'm assuming a LAMP environment.
 	$db['default']['password'] = '';
 	$db['default']['database'] = '';
 
-3. Change password salt for flexi auth, mailserver setup, recaptcha, etc
+3. Make sure to set your $config['base_url'] in ./application/config/config.php
+
+4. Change password salt for flexi auth, mailserver setup, recaptcha, etc
 Flexi_auth is the Codeigniter authentication library used by FFLProject, look through this configuration file for things you'd like to change: ./application/config/flexi_auth.php
 
-4. Make sure ./.htaccess is correctly rewrites to hide /index.php/ in Codeigniter's URL.  The included .htaccess file should work as long as you are hosting FFLProject from the root of your website.
+5. Make sure ./.htaccess is correctly rewrites to hide /index.php/ in Codeigniter's URL.  The included .htaccess file should work as long as you are hosting FFLProject from the root of your website.
 
-5. The location ./images/team_logos should be writable by your webserver to store uploaded team logos.
+6. The location ./images/team_logos should be writable by your webserver to store uploaded team logos.
 
-6. - Email templates here: ./application/views/includes/email
+7. - Email templates here: ./application/views/includes/email
    - Email settings: ./application/config/flexi_auth.php (email_reply, site_title)
    - Email server settings: ./application/config/email.php
 
-7. You can now browse to the FFLProject root and be guided through creating the super admin account.
+8. You can now browse to the FFLProject root and be guided through creating the super admin account.
 
 
 ### Prepare the first league.
