@@ -17,6 +17,8 @@ I'm assuming a LAMP environment.
 	$db['default']['password'] = '';
 	$db['default']['database'] = '';
 
+3. Your webserver needs to allow url rewriting for your site directory for Codeigniter to work.
+
 3. Make sure to set your $config['base_url'] in ./application/config/config.php
 
 4. Change password salt for flexi auth, mailserver setup, recaptcha, etc
