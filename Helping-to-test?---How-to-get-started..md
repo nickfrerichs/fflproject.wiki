@@ -70,11 +70,9 @@ As for the rest of the backend, it's very much in development, stay tuned.
      - C:\Python27\Scripts\pip.exe install MySQL-python
 * pip install tzlocal
 * edit config.py
-    #DB Config goes here
     DBHOST = ""
     DBUSER = ""
     DBPASS = ""
     DBNAME = ""
 
-    # Full path to your local web root
     BASEDIR = "c:\inetpub\wwwroot\"
