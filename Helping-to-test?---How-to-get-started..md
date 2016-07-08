@@ -11,11 +11,13 @@ I'm assuming a LAMP environment.
 	mysql -u mydbuser -p mynewdatabase < fflproject.sql
 
 2. Configure your database settings in codeigniter:
+```php
 	./application/config/database.php
 	$db['default']['hostname'] = '';
 	$db['default']['username'] = '';
 	$db['default']['password'] = '';
 	$db['default']['database'] = '';
+```
 
 3. Your webserver needs to allow url rewriting for your site directory for Codeigniter to work.
 
@@ -70,27 +72,41 @@ Flexi_auth is the Codeigniter authentication library used by FFLProject, look th
     DBNAME = ""
     BASEDIR = "c:\\inetpub\\wwwroot\\"
     PLAYER_UPDATE_CMD = ""
+```
 
 ##### Commands to run
 
 (For nearly everything, if you don't specify a week, weektype, or year, the current week will be used.  Use --hello if you want to know what it thinks the current week is)
 
 To test, you should be able to update players using:
-* python update.py --players
+```python
+python update.py --players
+```
 or
-* python update.py --players --photos (if you want to assign generic photos to players)
-
+```python
+python update.py --players --photos (if you want to assign generic photos to players)
+```
 Update nfl schedule for a specific week, or use "all" for the entire year.
-* python update.py --schedule --year 2016 --week all --weektype reg
+```python
+python update.py --schedule --year 2016 --week all --weektype reg
+```
 
 Update livestats for current or past week:
-* python livestats.py (for current week)
+```python
+python livestats.py (for current week)
+```
 or
-* python livestats.py --year 2015 --week 1 --weektype reg
+```python
+python livestats.py --year 2015 --week 1 --weektype reg
+```
 
 After a week is complete:
 Update league standings
-* python update.py --year 2015 --week 1 --weektype reg --standings
+```python
+python update.py --year 2015 --week 1 --weektype reg --standings
+```
 
 Calculate player summary stats (needed to calculate player stats faster).
-* python update.py --year 2015 --week 1 --weektype reg --summmary
+```python
+python update.py --year 2015 --week 1 --weektype reg --summmary
+```
