@@ -65,6 +65,16 @@ As for the rest of the backend, it's very much in development, stay tuned.
 * Install python 2.7 for windows: https://www.python.org/downloads/
 * C:\Python27\Scripts>pip.exe install nflgame
 * Install MySQL-python
-     - http://dev.mysql.com/downloads/connector/c/6.0.html#downloads
+     - Oracle mysql connector: http://dev.mysql.com/downloads/connector/c/6.0.html#downloads
      - Visual C++ Compiler: https://www.microsoft.com/en-us/download/confirmation.aspx?id=44266
-     - C:\Python27\Scripts\pip.exe install MySQL-python (you'll need Visual C++ compiler )
+     - C:\Python27\Scripts\pip.exe install MySQL-python
+* pip install tzlocal
+* edit config.py
+#DB Config goes here
+DBHOST = ""
+DBUSER = ""
+DBPASS = ""
+DBNAME = ""
+
+# Full path to your local web root
+BASEDIR = "c:\inetpub\wwwroot\"
