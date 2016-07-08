@@ -63,7 +63,7 @@ Flexi_auth is the Codeigniter authentication library used by FFLProject, look th
      - Oracle mysql connector: http://dev.mysql.com/downloads/connector/c/6.0.html#downloads
      - Visual C++ Compiler: https://www.microsoft.com/en-us/download/confirmation.aspx?id=44266
      - C:\Python27\Scripts\pip.exe install MySQL-python
-* pip install tzlocal
+* C:\Python27\Scripts\pip.exe install tzlocal
 * edit config.py (make a copy of config-example.py)
 ```python
     DBHOST = ""
