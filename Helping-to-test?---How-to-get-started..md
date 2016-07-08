@@ -74,7 +74,7 @@ Flexi_auth is the Codeigniter authentication library used by FFLProject, look th
     PLAYER_UPDATE_CMD = ""
 ```
 
-##### Commands to run
+##### All set?  Here are some commands to run
 
 (For nearly everything, if you don't specify a week, weektype, or year, the current week will be used.  Use --hello if you want to know what it thinks the current week is)
 
