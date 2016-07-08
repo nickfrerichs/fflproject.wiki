@@ -91,11 +91,11 @@ Update nfl schedule for a specific week, or use "all" for the entire year.
 python update.py --schedule --year 2016 --week all --weektype reg
 ```
 
-Update livestats for current or past week:
+Update livestats for the current week:
 ```python
-python livestats.py (for current week)
+python livestats.py
 ```
-or
+or for a specific week in the past
 ```python
 python livestats.py --year 2015 --week 1 --weektype reg
 ```
