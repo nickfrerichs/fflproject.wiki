@@ -62,9 +62,9 @@ As for the rest of the backend, it's very much in development, stay tuned.
 
 
 #### Windows (python 2.7)
-- Install python 2.7 for windows: https://www.python.org/downloads/
-- C:\Python27\Scripts>pip.exe install nflgame
-- Install MySQL-python
--- http://dev.mysql.com/downloads/connector/c/6.0.html#downloads
--- Visual C++ Compiler: https://www.microsoft.com/en-us/download/confirmation.aspx?id=44266
--- C:\Python27\Scripts\pip.exe install MySQL-python (you'll need Visual C++ compiler )
+* Install python 2.7 for windows: https://www.python.org/downloads/
+* C:\Python27\Scripts>pip.exe install nflgame
+* Install MySQL-python
+** http://dev.mysql.com/downloads/connector/c/6.0.html#downloads
+** Visual C++ Compiler: https://www.microsoft.com/en-us/download/confirmation.aspx?id=44266
+** C:\Python27\Scripts\pip.exe install MySQL-python (you'll need Visual C++ compiler )
