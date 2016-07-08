@@ -82,9 +82,9 @@ To test, you should be able to update players using:
 ```python
 python update.py --players
 ```
-or
+or if you want to assign generic photos to players
 ```python
-python update.py --players --photos (if you want to assign generic photos to players)
+python update.py --players --photos
 ```
 Update nfl schedule for a specific week, or use "all" for the entire year.
 ```python
