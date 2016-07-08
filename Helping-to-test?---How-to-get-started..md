@@ -62,6 +62,7 @@ As for the rest of the backend, it's very much in development, stay tuned.
 
 
 #### Windows (python 2.7)
+( Good guide here if you want to have python in your path https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
 * Install python 2.7 for windows: https://www.python.org/downloads/
 * C:\Python27\Scripts>pip.exe install nflgame
 * Install MySQL-python
