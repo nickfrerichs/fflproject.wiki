@@ -52,7 +52,7 @@ Flexi_auth is the Codeigniter authentication library used by FFLProject, look th
 ### Back end installation (python):
 * make sure these packages are installed (argparse, nflgame, MySQL-python, tzlocal)
 
-* edit ./python/config.py with your DB credentials and player
+* edit ./python/config.py (make a copy of config-example.py) with your DB credentials and nflgame player-update command
 
 
 ##### Specific Windows instructions (python 2.7)
