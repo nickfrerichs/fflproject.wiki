@@ -4,35 +4,44 @@
 ### Front end installation
 
 1. Create a new database and import fflproject.sql
-```bash
-****mysqladmin -u mydbuser -p create mynewdatabase
-****mysql -u mydbuser -p mynewdatabase < fflproject.sql
-```
-2. Configure your database settings in codeigniter:
-```php
-./application/config/database.php
-$db['default']['hostname'] = '';
-$db['default']['username'] = '';
-$db['default']['password'] = '';
-$db['default']['database'] = '';
+
+    ```bash
+    mysqladmin -u mydbuser -p create mynewdatabase
+    mysql -u mydbuser -p mynewdatabase < fflproject.sql
+    ```
+2. Configure settings in config.php:
+    ```php
+// http:// base url
+$fflp_baseurl = '';
+
+// Database settings
+$fflp_dbhost = '';
+$fflp_dbname = '';
+$fflp_dbuser = '';
+$fflp_dbpass = '';
+
+// For email to work
+$fflp_email_site_title = '';
+$fflp_email_reply_to = "";
+$fflp_smtp_host = 'ssl://smtp.gmail.com';
+$fflp_smtp_user = '';
+$fflp_smtp_pass = '';
+$fflp_smtp_port = 465;
+
+// You should also set these for security
+$fflp_encryption_key = '';
+$fflp_salt = '';
 ```
 
 3. Your webserver needs to allow url rewriting for your site directory for Codeigniter to work.
 
-4. Make sure to set your $config['base_url'] in ./application/config/config.php
+    1. (Apache) Make sure `.htaccess` correctly rewrites to hide `/index.php/` in Codeigniter's URL.  The included `.htaccess` file should work as long as you are hosting FFLProject from the root of your website.
 
-5. Change password salt for flexi auth, mailserver setup, recaptcha, etc
-Flexi_auth is the Codeigniter authentication library used by FFLProject, look through this configuration file for things you'd like to change: ./application/config/flexi_auth.php
+7. The location `./images/team_logos` should be writable by your webserver to store uploaded team logos.
 
-6. Make sure ./.htaccess is correctly rewrites to hide /index.php/ in Codeigniter's URL.  The included .htaccess file should work as long as you are hosting FFLProject from the root of your website.
+8. Email templates are located here: `./application/views/includes/email`
 
-7. The location ./images/team_logos should be writable by your webserver to store uploaded team logos.
-
-8. - Email templates here: ./application/views/includes/email
-   - Email settings: ./application/config/flexi_auth.php (email_reply, site_title)
-   - Email server settings: ./application/config/email.php
-
-9. You can now browse to the FFLProject root and be guided through creating the super admin account.
+9. Browse to the FFLProject root url and you'll be prompted to create a super admin account.
 
 
 
