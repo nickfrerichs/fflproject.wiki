@@ -4,9 +4,10 @@
 ### Front end installation
 
 1. Create a new database and import fflproject.sql
+```bash
 	mysqladmin -u mydbuser -p create mynewdatabase
 	mysql -u mydbuser -p mynewdatabase < fflproject.sql
-
+```
 2. Configure your database settings in codeigniter:
 ```php
 	./application/config/database.php
