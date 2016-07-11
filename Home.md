@@ -10,4 +10,4 @@ FFL Project is a bunch of code written specific for my fantasy football league. 
 * Flexibility: custom positions, custom scoring definitions
 
 #####How do I get started?
-Follow steps 1, 2, and 3 on the sidebar to the right.
+Follow steps 1-4 on the sidebar to the right.
