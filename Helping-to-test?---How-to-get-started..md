@@ -1,8 +1,5 @@
 ## How do I get started?
 
-FFL Project was originally a bunch of code written specific to my fantasy football league.  I did not originally build it with the intention of making it available to others, but have tried to adapt it to be installable.  That said, it's far from perfect.
-
-I'm assuming a LAMP environment.
 
 ### Front end installation
 
