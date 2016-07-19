@@ -46,5 +46,6 @@ This is not built into the site, however league admins can manage team rosters a
 #### Owners should now be able to set lineups.  Live scoring should work as well.
 
 ### Other things you might want to do
+* Admin > Waiver Wire / Trades > (make settings / deadline changes here)
 * Admin > League > Divisions - These are optional, really only affect the grouping of teams on the standings page.
 * Admin > Content > * - Edit various pages for your league (news, playoffs, rules)
