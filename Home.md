@@ -1,6 +1,6 @@
 ###Welcome to the FFLProject wiki!
 
-FFL Project is a bunch of code written specific for my fantasy football league. I did not originally build it with the intention of making it available to others, but after the fact tried to adapt it to be installable and customizable.
+FFL Project is a CodeIgniter site I created for my fantasy football league. I did not originally build it with the intention of making it available to others, but after the fact tried to adapt it to be installable and customizable.
 
 #####Features of the FFLProject:
 * Historic statistics: Only rosters are cleared from year to year, statistics live on.
