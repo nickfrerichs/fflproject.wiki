@@ -45,3 +45,8 @@ $fflp_salt = '';
 
 
 
+#### Having problems?
+* make sure to you have `short_open_tag = On` set in your php.ini config.
+* If you are running IIS and live draft/chat are not working, there is a buffer setting that may need adjusting.
+(http://php.net/manual/en/function.flush.php#113360)  The following command has been known to disable it.
+    * `%windir%\system32\inetsrv\appcmd.exe set config /section:handlers "/[name='PHP54_via_FastCGI'].ResponseBufferLimit:0"`
