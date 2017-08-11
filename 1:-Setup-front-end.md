@@ -9,7 +9,7 @@
     mysqladmin -u mydbuser -p create mynewdatabase
     mysql -u mydbuser -p mynewdatabase < fflproject.sql
     ```
-2. Configure settings in config.php:
+2. Configure settings in config.php, place in the site's root directory:
     ```php
 // http:// base url
 $fflp_baseurl = '';
