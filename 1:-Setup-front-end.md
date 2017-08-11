@@ -11,27 +11,27 @@
     ```
 2. Configure settings in config.php, place in the site's root directory:
     ```php
-// http:// base url
-$fflp_baseurl = '';
+    // http:// base url
+    $fflp_baseurl = '';
 
-// Database settings
-$fflp_dbhost = '';
-$fflp_dbname = '';
-$fflp_dbuser = '';
-$fflp_dbpass = '';
+    // Database settings
+    $fflp_dbhost = '';
+    $fflp_dbname = '';
+    $fflp_dbuser = '';
+    $fflp_dbpass = '';
 
-// For email to work
-$fflp_email_site_title = '';
-$fflp_email_reply_to = "";
-$fflp_smtp_host = 'ssl://smtp.gmail.com';
-$fflp_smtp_user = '';
-$fflp_smtp_pass = '';
-$fflp_smtp_port = 465;
+    // For email to work
+    $fflp_email_site_title = '';
+    $fflp_email_reply_to = "";
+    $fflp_smtp_host = 'ssl://smtp.gmail.com'; 
+    $fflp_smtp_user = '';
+    $fflp_smtp_pass = '';
+    $fflp_smtp_port = 465;
 
-// You should also set these for security
-$fflp_encryption_key = '';
-$fflp_salt = '';
-```
+    // You should also set these for security
+    $fflp_encryption_key = '';
+    $fflp_salt = '';
+    ```
 
 3. Your webserver needs to allow url rewriting for your site directory for Codeigniter to work.
 
