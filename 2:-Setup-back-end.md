@@ -5,6 +5,8 @@
 ##### Linux
 * make sure these packages are installed (argparse, nflgame, MySQL-python, tzlocal)
 
+*nflgame* is actively maintained under a different fork, you'll likely want to use https://github.com/derek-adair/nflgame, or `pip install nflgame-redux`
+
 ##### Windows
 ( Good guide here if you want to have python in your path https://github.com/BurntSushi/nfldb/wiki/Python-&-pip-Windows-installation)
 * Install python 2.7 for windows: https://www.python.org/downloads/
