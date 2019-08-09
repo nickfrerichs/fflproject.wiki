@@ -21,6 +21,7 @@
     $fflp_dbpass = '';
 
     // For email to work
+    $fflp_site_title = '';
     $fflp_email_site_title = '';
     $fflp_email_reply_to = "";
     $fflp_smtp_host = 'ssl://smtp.gmail.com'; 
