@@ -18,7 +18,7 @@
 * `C:\Python27\Scripts\pip.exe install tzlocal`
 
 #### Edit config.py
-* make a copy of `config-example.py`
+* make a copy of `python\config-example.py`
 ```python
     DBHOST = ""
     DBUSER = ""
