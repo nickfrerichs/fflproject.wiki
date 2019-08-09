@@ -3,6 +3,9 @@
 
 ### Front end installation
 
+0. Prerequisites
+   Install a LAMP stack. Make sure open_short_tags = On in your php.ini
+
 1. Create a new database and import fflproject.sql
 
     ```bash
