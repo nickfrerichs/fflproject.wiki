@@ -30,7 +30,7 @@
 
 #### All set?  Test it out!
 
-To test, you should be able to update players using:
+To test, you should be able to update players (make sure you set PLAYER_UPDATE_CMD) using:
 ```
 python update.py --players
 ```
